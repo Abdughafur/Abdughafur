@@ -11,6 +11,10 @@ on:
       - master
       - main
 
+concurrency:
+  group: 3d-city-builder
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
