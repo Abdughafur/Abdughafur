@@ -28,3 +28,9 @@ jobs:
           base: ""
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year 
+
+          extras_css: |
+            path[fill="#9be9a8"] { fill: #bae6fd !important; }
+            path[fill="#40c463"] { fill: #38bdf8 !important; }
+            path[fill="#30a14e"] { fill: #0284c7 !important; }
+            path[fill="#216e39"] { fill: #0369a1 !important; }
